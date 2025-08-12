@@ -1,0 +1,16 @@
+/cardapio_modelo/
+|-- /assets/
+|   |-- /css/
+|   |   `-- style.css         // Seu CSS customizado
+|   |-- /js/
+|   |   `-- script.js         // Seu JavaScript para o carrinho
+|   `-- /img/
+|       `-- produto_exemplo.jpg // Imagens dos produtos
+|
+|-- /includes/
+|   |-- cabecalho.php       // Header do HTML
+|   `-- rodape.php          // Footer do HTML
+|
+|-- cardapio-data.php       // O "banco de dados" do cardápio
+|-- index.php               // A página principal que monta tudo
+`-- README.md               // Instruções para você mesmo

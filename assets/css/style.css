@@ -1,0 +1,107 @@
+/*
+ * Arquivo: assets/css/style.css
+ * Paleta: Mostarda e Vermelho
+ */
+
+/* Variáveis de Cor para fácil manutenção */
+:root {
+    --cor-primaria: #D4A017; /* Um tom de mostarda mais fechado */
+    --cor-secundaria: #DC3545; /* Vermelho "danger" do Bootstrap */
+    --cor-fundo: #f8f9fa; /* Cinza bem claro do Bootstrap */
+    --cor-texto: #212529; /* Preto suave do Bootstrap */
+    --cor-navbar: #ffffff;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    /* Adiciona espaço no topo para compensar a navbar fixa */
+    padding-top: 80px; 
+}
+
+/* --- Barra de Navegação (Header) --- */
+.navbar {
+    background-color: var(--cor-navbar);
+    border-bottom: 3px solid var(--cor-primaria);
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--cor-texto);
+}
+
+.navbar-brand:hover {
+    color: var(--cor-primaria);
+}
+
+/* --- Cards de Produto --- */
+.card {
+    border: 1px solid #ddd;
+    transition: box-shadow .3s ease-in-out;
+}
+
+.card:hover {
+    box-shadow: 0 4px 15px rgba(0,0,0,.15);
+}
+
+.card-title {
+    color: var(--cor-texto);
+    font-weight: 600;
+}
+
+.card-text.fw-bold {
+    color: var(--cor-primaria);
+    font-size: 1.4rem !important;
+}
+
+.card-footer {
+    background-color: transparent;
+    border-top: none;
+}
+
+/* --- Botão Principal do Card --- */
+.btn-success {
+    background-color: var(--cor-primaria);
+    border-color: var(--cor-primaria);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-success:hover {
+    background-color: #b3860f; /* Mostarda um pouco mais escuro no hover */
+    border-color: #b3860f;
+}
+
+/* --- Botão Flutuante do Carrinho (FAB) --- */
+.cart-fab {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1050; /* Z-index alto para ficar sobre tudo */
+}
+
+.cart-fab button {
+    background-color: var(--cor-primaria);
+    border: none;
+    width: 60px;
+    height: 60px;
+    color: white;
+    font-size: 28px;
+}
+
+.cart-fab button:hover {
+    background-color: #b3860f;
+    color: white;
+}
+
+.cart-fab .badge {
+    background-color: var(--cor-secundaria) !important; /* Vermelho para a notificação */
+    font-size: 12px;
+}
+
+/* --- Rodapé (Footer) --- */
+.footer {
+    background-color: #343a40; /* Cinza escuro */
+}
